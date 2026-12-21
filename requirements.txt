@@ -1,0 +1,4 @@
+# Python 3.13. P18-P21 offline reports and simulation tests (no vLLM).
+aiohttp==3.14.5
+msgspec==0.23.0
+numpy==2.4.6

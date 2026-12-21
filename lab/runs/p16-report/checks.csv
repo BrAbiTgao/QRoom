@@ -1,0 +1,5 @@
+case,vs_depth_pct,wins,worst_jct_pct,cold_pct,worst_cold_pct,worst_queue_pct,max_passes,performance,fair,pass,vs_q-bound_pct,vs_q-pace_pct
+A1,12.549909,4,4.218443,-9.388565,-5.809106,-6.47262,12,False,True,False,2.543912,-8.097721
+B1,2.133889,6,-3.242135,-21.456859,-20.880649,-22.010221,12,False,True,False,-1.189355,-0.010885
+B2,8.46116,6,3.427327,-15.848165,-19.34859,-20.126097,12,False,True,False,,
+A2,4.566168,9,-1.618447,-17.775422,-13.42358,-14.03924,12,False,True,False,,

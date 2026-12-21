@@ -1,0 +1,19 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.safetensors
+*.pt
+*.pth
+*.bin
+models/
+.DS_Store
+outputs/
+# Keep the checked-in archive; opt in to any new run explicitly.
+/lab/runs/*

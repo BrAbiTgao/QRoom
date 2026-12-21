@@ -1,0 +1,71 @@
+{
+  "APC_POLICY": "lru",
+  "KV_BLOCKS": "8191",
+  "TRACE": "0",
+  "BUDGET": "2048",
+  "PORT": "18182",
+  "GPU": "2",
+  "APC_QUEUE_BENCH": "1",
+  "APC_MAX_SEQS": "16",
+  "APC_COHORT_BENCH": "1",
+  "only": null,
+  "first": null,
+  "matrix": [
+    [
+      "G0",
+      [
+        "q-depth"
+      ]
+    ],
+    [
+      "H1",
+      [
+        "q-depth",
+        "q-fixed",
+        "q-room"
+      ]
+    ],
+    [
+      "I1",
+      [
+        "q-fixed",
+        "q-room",
+        "q-depth"
+      ]
+    ],
+    [
+      "I2",
+      [
+        "q-depth",
+        "q-room",
+        "q-fixed"
+      ]
+    ],
+    [
+      "H2",
+      [
+        "q-room",
+        "q-fixed",
+        "q-depth"
+      ]
+    ],
+    [
+      "J1",
+      [
+        "q-depth",
+        "q-fixed",
+        "q-room-fair",
+        "q-room"
+      ]
+    ],
+    [
+      "J2",
+      [
+        "q-room",
+        "q-room-fair",
+        "q-fixed",
+        "q-depth"
+      ]
+    ]
+  ]
+}

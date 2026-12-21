@@ -1,0 +1,33 @@
+{
+  "APC_POLICY": "lru",
+  "KV_BLOCKS": "8191",
+  "TRACE": "0",
+  "BUDGET": "2048",
+  "PORT": "18129",
+  "GPU": "3",
+  "APC_QUEUE_BENCH": "1",
+  "APC_MAX_SEQS": "4",
+  "only": null,
+  "first": null,
+  "matrix": [
+    [
+      "repeat",
+      [
+        "q-auto-base-rr",
+        "q-auto-base-lru",
+        "q-rr",
+        "q-lru",
+        "rr",
+        "lru"
+      ]
+    ],
+    [
+      "light",
+      [
+        "q-auto-base-rr",
+        "lru",
+        "q-lru"
+      ]
+    ]
+  ]
+}

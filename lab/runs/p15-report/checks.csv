@@ -1,0 +1,5 @@
+case,pressure,vs_lru_pct,vs_q-lru_pct,vs_pace_pct,vs_q-depth_pct,p95_pct,faster,baseline_pass,both_pass
+A1,True,-38.722387,-33.576419,-4.682402,15.313311,-34.689535,13,True,True
+A2,True,-42.195797,-32.617673,-4.001433,18.878616,-37.734454,13,True,True
+B1,True,-40.19776,-20.358895,-10.759048,7.839169,-32.17926,14,True,True
+B2,True,-38.436285,-19.928512,-8.792423,2.748483,-30.663718,14,True,True

@@ -1,0 +1,5 @@
+case,mean_pct,wins,max_jct_pct,max_passes,max_total_wait_pct,worst_sid,worst_pct,slower25,bounded,fair,speed,joint,vs_set_pct
+E1,-5.579963,14,-9.542595,12,-15.450105,0,-0.496577,0,True,True,True,True,1.445737
+F1,0.732601,2,1.990008,12,2.560996,20,4.852405,0,True,False,False,False,-2.226177
+F2,-4.186989,13,-1.420466,12,-1.535521,20,0.579744,0,True,True,True,True,
+E2,2.070432,2,-4.594714,12,-9.376077,10,7.93994,0,True,True,False,False,

@@ -1,0 +1,32 @@
+{
+  "APC_POLICY": "lru",
+  "KV_BLOCKS": "8191",
+  "TRACE": "0",
+  "BUDGET": "2048",
+  "PORT": "18162",
+  "GPU": "2",
+  "APC_QUEUE_BENCH": "1",
+  "APC_MAX_SEQS": "4",
+  "only": null,
+  "first": null,
+  "matrix": [
+    [
+      "A1",
+      [
+        "q-depth",
+        "q-set",
+        "q-bound",
+        "q-pace"
+      ]
+    ],
+    [
+      "B1",
+      [
+        "q-pace",
+        "q-bound",
+        "q-set",
+        "q-depth"
+      ]
+    ]
+  ]
+}
